@@ -3,7 +3,7 @@
 // Semantic firmware version — bump on every release.
 #define FW_VERSION_MAJOR 2
 #define FW_VERSION_MINOR 0
-#define FW_VERSION_PATCH 0
+#define FW_VERSION_PATCH 4
 
 #define FW_STRINGIFY2(x) #x
 #define FW_STRINGIFY(x) FW_STRINGIFY2(x)

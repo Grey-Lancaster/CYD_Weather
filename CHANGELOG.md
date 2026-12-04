@@ -9,6 +9,12 @@ once patch would reach double digits (e.g. `1.0.9` + one release =
 
 ## [Unreleased]
 
+## [2.0.4] - 2026-12-03
+
+### Fixed
+- WiFi setup: pressing Back while connecting no longer leaves the network list stuck on
+  'Scan failed, retrying...' (TouchWifiProvisioner 1.7.2).
+
 ## [2.0.0] - 2026-10-13
 
 The modernised release: one build per board (including the new 3.5" CYD), pinned dependencies,
